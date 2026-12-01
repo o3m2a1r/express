@@ -5,7 +5,7 @@
   "private": true,
   "main": "express.js",
   "scripts": {
-    "start:prod": "node dist/src/main"
+    "start:prod": "node dist/src/express"
   },
   "dependencies": {
     "express": "4.x"
